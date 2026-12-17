@@ -1,0 +1,11 @@
+@"
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+mlruns/
+mlflow.db
+.venv/
+venv/
+.env
+.vscode/
+"@ | Out-File -Encoding utf8 .gitignore

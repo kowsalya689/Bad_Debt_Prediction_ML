@@ -1,0 +1,9 @@
+__pycache__
+*.pyc
+.venv
+.git
+*.csv
+!models/*.csv
+cleaned_bad_debt_data.csv
+mlruns
+mlflow.db
